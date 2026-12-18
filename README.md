@@ -39,7 +39,7 @@ This project applies various machine learning algorithms to predict whether a br
 - Data exploration and visualization
 - Data cleaning, handling missing values, and feature scaling
 - Training and comparison of multiple models: Logistic Regression, SVM, Decision Tree, Random Forest, KNN
-- Model evaluation using accuracy, precision, recall, F1-score, AUC, confusion matrix, and ROC curve
+- Model evaluation using accuracy, precision, recall, F1-score, AUC, confusion matrix and ROC curve
 - Hyperparameter tuning for Random Forest using GridSearchCV
 - Prediction for new patients with probability scores
 
